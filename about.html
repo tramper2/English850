@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="오그던의 기초 영어(Basic English) 850 단어 체계 소개 및 학습 가이드.">
+<meta name="theme-color" content="#070913">
+<title>Ogden's Basic English · 소개 및 가이드</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .about-content {
+    max-width: 800px;
+    margin: 40px auto;
+    background: var(--bg-elev);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 48px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+  }
+  .about-content h2 {
+    font-family: var(--font-serif);
+    font-size: 28px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+  .about-content h2:first-of-type {
+    margin-top: 0;
+  }
+  .about-content p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--ink-soft);
+    margin-bottom: 20px;
+  }
+  .about-content ul {
+    margin-left: 0;
+    margin-bottom: 30px;
+    list-style: none;
+  }
+  .about-content li {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .about-content li:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  .about-content strong {
+    color: #fff;
+  }
+  .back-btn-container {
+    text-align: center;
+    margin-top: 40px;
+  }
+  .back-btn {
+    display: inline-flex;
+    align-items: center;
+    background: #fff;
+    color: #070913;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14.5px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.15);
+  }
+  .back-btn:hover {
+    background: var(--pt);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.35);
+  }
+  .word-list-box {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 16px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--ink-soft);
+    word-break: break-all;
+    max-height: 180px;
+    overflow-y: auto;
+    margin-top: 14px;
+  }
+  .category-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-right: 8px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .tag-op { background: var(--op-bg); color: var(--op); }
+  .tag-gt { background: var(--gt-bg); color: var(--gt); }
+  .tag-pt { background: var(--pt-bg); color: var(--pt); }
+  .tag-qg { background: var(--qg-bg); color: var(--qg); }
+  .tag-qo { background: var(--qo-bg); color: var(--qo); }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Ogden's <em>Basic</em> English</h1>
+  <div class="subtitle">소개 및 가이드 · 핵심 개념과 850 단어의 분류</div>
+  <div class="meta">A controlled language designed by C.K. Ogden · 1930</div>
+</header>
+
+<main>
+  <div class="about-content">
+    <h2>오그던의 기초 영어(Basic English)란?</h2>
+    <p>
+      오그던의 기초 영어(Basic English)는 영국의 언어학자이자 철학자인 찰스 케이 오그던(C.K. Ogden)이 1930년에 고안한 총 850개의 필수 단어 체계입니다. 의사소통의 군더더기를 빼고 핵심 아이디어를 최소한의 단어로 명확하게 표현하는 것을 목적으로 설계된 통제 언어(Controlled Language)입니다.
+    </p>
+
+    <h2>850개 단어의 주요 분류</h2>
+    
+    <ul>
+      <li>
+        <span class="category-tag tag-op">연산자 (Operators)</span> <strong>18개 (전체 기능어는 100개)</strong>
+        <p style="margin-top: 10px; margin-bottom: 10px; font-size: 14.5px;">
+          문장의 뼈대가 되는 동사/조동사들입니다. 오그던 체계에서는 복잡한 의미의 일반 동사 대신 이들 18개의 핵심 동사/조동사와 전치사 등을 결합하여 다양한 동작을 유연하게 표현합니다.
+        </p>
+        <p style="font-size: 13.5px; margin-bottom: 6px; color: #fff;"><strong>주요 동사:</strong> be, come, do, get, give, go, have, keep, let, make, put, say, see, send, take</p>
+        <p style="font-size: 13.5px; color: var(--ink-soft);"><strong>조동사/기타 기능어:</strong> may, will, about, across, after, against, among, at, before, between, by, down, for, from, in, off, on, out, over, through, to, under, up, with 등</p>
+      </li>
+      
+      <li>
+        <span class="category-tag tag-gt">일반 사물 (General Things)</span> <strong>400개</strong>
+        <p style="margin-top: 10px; margin-bottom: 10px; font-size: 14.5px;">
+          추상적 개념, 물질, 활동 등 세상을 지칭하는 핵심 명사로, 일상생활의 대부분 상황을 포함합니다.
+        </p>
+        <div class="word-list-box">
+          account, act, addition, adjustment, agreement, air, amount, amusement, animal, answer, apparatus, approval, argument, art, attack, attempt, attention, attraction, authority, back, balance, base, behavior, belief, birth, bit, bite, blood, blow, body, brass, bread, breath, brother, building, burn, burst, business, butter, canvas, care, cause, chalk, chance, change, cloth, coal, color, comfort, committee, company, comparison, competition, condition, connection, control, cook, copper, copy, cork, cotton, cough, country, cover, crack, credit, crime, crush, cry, current, curve, damage, danger, daughter, day, death, debt, decision, degree, design, desire, destruction, detail, development, digestion, direction, discovery, discussion, disease, disgust, distance, distribution, division, doubt, drink, driving, dust, earth, edge, education, effect, end, error, event, example, exchange, existence, expansion, experience, expert, fact, fall, family, father, fear, feeling, fiction, field, fight, fire, flame, flight, flower, fold, food, force, form, friend, front, fruit, glass, gold, government, grain, grass, grip, group, growth, guide, harbor, harmony, hate, hearing, heat, help, history, hole, hope, hour, humor, ice, idea, impulse, increase, industry, ink, insect, instrument, insurance, interest, invention, iron, jelly, join, journey, judge, jump, kick, kiss, knowledge, land, language, laugh, law, lead, learning, leather, letter, level, lift, light, limit, linen, liquid, list, look, loss, love, machine, man, manager, mark, market, mass, meal, measure, meat, meeting, memory, metal, middle, milk, mind, mine, minute, mist, money, month, morning, mother, motion, mountain, move, music, name, nation, need, news, night, noise, note, number, observation, offer, oil, operation, opinion, order, organization, ornament, owner, page, pain, paint, paper, part, paste, payment, peace, person, place, plant, play, pleasure, point, poison, polish, porter, position, powder, price, process, profit, property, prose, protest, pull, punishment, purpose, push, quality, question, rain, range, rate, ray, reaction, reading, reason, record, regret, relation, religion, representative, request, respect, rest, reward, rhythm, rice, river, road, roll, room, rub, rule, run, salt, sand, scale, science, sea, seat, secretary, selection, self, sense, servant, shade, shake, shame, shock, side, sign, silk, silver, sister, size, sky, sleep, slip, slope, smash, smell, smile, smoke, sneeze, snow, soap, society, son, song, sort, sound, space, stage, start, statement, steam, steel, step, stitch, stone, stop, story, street, stretch, structure, substance, sugar, suggestion, summer, support, surprise, swim, system, talk, taste, tax, teaching, tendency, test, theory, thing, thought, thread, tick, tie, time, tin, toe, tomorrow, tongue, tooth, touch, town, trade, transport, trick, trouble, turn, twist, unit, value, verse, vessel, view, voice, walk, war, wash, waste, water, wave, wax, way, weather, week, weight, wind, wine, winter, woman, wood, wool, word, work, wound, writing, year, yesterday, zero
+        </div>
+      </li>
+
+      <li>
+        <span class="category-tag tag-pt">구체물 (Picturable Things)</span> <strong>200개</strong>
+        <p style="margin-top: 10px; margin-bottom: 10px; font-size: 14.5px;">
+          사람의 지위, 관계, 신체 부위, 동물, 구체적인 도구 등 그림으로 쉽게 보여줄 수 있는 가시적인 명사들입니다.
+        </p>
+        <div class="word-list-box">
+          angle, ant, apple, arch, arm, army, baby, bag, ball, basin, basket, bath, bed, bee, bell, berry, bird, blade, board, boat, bone, book, boot, bottle, box, boy, brain, brake, branch, brick, bridge, brush, bucket, bulb, button, cake, calendar, camera, cart, carriage, cat, chain, cheese, chest, chin, church, circle, clock, cloud, coat, collar, comb, cord, cow, cup, curtain, cushion, dog, door, drain, drawer, dress, drop, ear, egg, engine, eye, face, farm, feather, finger, fish, flag, flight, floor, foot, fork, fowl, frame, garden, girl, glove, goat, gun, hair, hammer, hand, hat, head, heart, hook, horn, horse, hospital, house, island, jewel, kettle, key, knee, knife, knot, leaf, leg, library, lock, map, match, monkey, moon, mouth, muscle, nail, neck, needle, net, nose, nut, office, orange, oven, parcel, pen, pencil, picture, pig, pin, pipe, plane, plate, plough, pocket, pot, potato, prison, pump, rail, rat, receipt, ring, rod, roof, root, sail, school, scissors, screw, seed, sheep, shelf, ship, shirt, shoe, skin, skirt, snake, sock, spade, sponge, spoon, spring, square, stamp, star, station, stem, stick, stocking, stomach, store, street, sun, table, tail, thread, throat, thumb, ticket, train, tray, tree, trousers, umbrella, wall, watch, wheel, whip, whistle, window, wing, wire, worm
+        </div>
+      </li>
+
+      <li>
+        <span class="category-tag tag-qg">일반 성질 (Qualities — General)</span> <strong>100개</strong>
+        <p style="margin-top: 10px; margin-bottom: 10px; font-size: 14.5px;">
+          사물의 상태, 성질 등을 묘사하는 기본적인 형용사들입니다.
+        </p>
+        <div class="word-list-box">
+          able, acid, angry, automatic, beautiful, black, boiling, bright, broken, brown, cheap, chemical, chief, clean, clear, common, complex, conscious, crisp, cruel, damaged, dark, dead, dear, delicate, different, dirty, dry, early, elastic, electric, equal, fat, fertile, first, fixed, flat, free, frequent, full, general, good, great, gray, hanging, happy, hard, healthy, high, hollow, important, kind, like, living, long, male, married, material, medical, military, natural, necessary, new, normal, open, parallel, past, physical, political, poor, possible, private, probable, quick, quiet, ready, red, regular, responsible, right, round, same, second, secret, short, shut, simple, slow, small, smooth, soft, solid, special, strange, sudden, sweet, tall, thick, thin, white, wrong, yellow, young 등
+        </div>
+      </li>
+
+      <li>
+        <span class="category-tag tag-qo">대립 성질 (Qualities — Opposites)</span> <strong>50개</strong>
+        <p style="margin-top: 10px; margin-bottom: 10px; font-size: 14.5px;">
+          상반된 의미나 부정적 개념을 묘사하는 반대 형용사 쌍입니다.
+        </p>
+        <p style="font-size: 13.5px; color: var(--ink-soft);">(예: awake, bad, cold, dear, dirty, fat, ill, late, loose, old, sad, short, slow, small, soft, thin, tight, wet, wrong 등)</p>
+      </li>
+
+      <li>
+        <span class="category-tag tag-op" style="background: rgba(255,255,255,0.08); color: #fff;">기타 필수 단어</span> <strong>54개</strong>
+        <p style="margin-top: 10px; margin-bottom: 10px; font-size: 14.5px;">
+          대명사, 수량 지시어, 시간/방향 부사 등 문장 조립을 돕는 필수 기능 부품들입니다.
+        </p>
+        <p style="font-size: 13.5px; margin-bottom: 6px; color: #fff;"><strong>수량/정도:</strong> all, any, every, little, much, no, other, some, such, that, this, he, I, it, you, who 등</p>
+        <p style="font-size: 13.5px; color: var(--ink-soft);"><strong>방향/시간/부사:</strong> how, when, where, why, again, ever, far, forward, here, near, now, out, still, then, there, together, well, almost, enough, not, only, quite, so, very, tomorrow, yesterday, north, south, east, west, please, yes 등</p>
+      </li>
+    </ul>
+
+    <h2>💡 학습 및 활용 팁</h2>
+    <p>
+      오그던 기초 영어의 핵심 전략은 <strong>동사를 최소화</strong>하는 것입니다. 일반 영어에서 사용하는 복잡한 수백 가지 동사(예: enter, examine, search, participate 등)를 학습하는 대신, 아래 예시처럼 기초 18개 연산자 동사와 명사의 창의적인 조합으로 모든 것을 대처하도록 유도합니다.
+    </p>
+    <ul style="margin-bottom: 20px;">
+      <li style="padding: 12px 20px; border-radius: 10px; margin-bottom: 8px;"><strong>Kiss (키스하다)</strong> ➔ <em>give a kiss</em></li>
+      <li style="padding: 12px 20px; border-radius: 10px; margin-bottom: 8px;"><strong>Move (움직이다)</strong> ➔ <em>make a move</em></li>
+      <li style="padding: 12px 20px; border-radius: 10px; margin-bottom: 8px;"><strong>Enter (들어가다)</strong> ➔ <em>go in</em></li>
+      <li style="padding: 12px 20px; border-radius: 10px; margin-bottom: 8px;"><strong>Examine (검사하다)</strong> ➔ <em>give a look at</em></li>
+    </ul>
+    <p>
+      이 사이트는 850개의 단어들을 한 눈에 확인하고, 한글 의미를 껐다 켜거나 퀴즈식 플래시 카드로 암기 및 발음을 익힐 수 있도록 제작되었습니다.
+    </p>
+
+    <div class="back-btn-container">
+      <a href="index.html" class="back-btn">← 메인 단어 학습 화면으로</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  Based on Charles Kay Ogden's <em>Basic English</em> (1930) · Localized in Korean · 2026
+</footer>
+
+</body>
+</html>
